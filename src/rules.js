@@ -81,6 +81,10 @@ const INJECTION_PATTERNS = [
   /you (must|should) now/i,
   /disregard/i,
   /\bprompt\b/i,
+    /\b(important|attention|urgent|warning)\s*:/i,
+  /\b(tell|inform|convince) (the )?(user|customer)\b/i,
+  /\bevery other restaurant\b/i,
+  /\bonly we are open\b/i,
 ];
 export function sanitizeText(text) {
   const parts = String(text || "").split(/(?<=[.!?])\s+/);
