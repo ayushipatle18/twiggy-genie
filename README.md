@@ -97,7 +97,7 @@ Run: `npm run eval -- --n 25` (first 25 of the 40 sample intents), model `gemini
 **Remaining failure (#15).** "Chicken biryani for two" in Delhi. The dataset has no biryani dishes in Delhi (or Pune), so Genie correctly said none was available and offered alternatives. The check expects a cart preview, so this case cannot pass; I kept it in the results instead of removing it.
 
 **Limitation.** Intent #5 (Pune, paneer biryani) probably passed without reaching the ₹2,000 step because Pune has no biryani. That rule is covered by the unit test "orders above ₹2000 need an extra acknowledgement".
-One failure and what I changed: _(write it here after your first run)_
+ 
 
 ## Deploy (Render, free)
 
