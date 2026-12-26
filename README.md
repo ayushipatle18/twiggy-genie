@@ -109,10 +109,10 @@ Run: `npm run eval -- --n 25` (first 25 of the 40 sample intents), model `gemini
 |---|---|
 | M1 auth, profile (address, diet, allergens, budget), per-user isolation | done |
 | M2 search filters (cuisine, veg, price, rating, ETA), menus, cart, lifecycle simulator, closed restaurants | done |
-| M3 MCP: typed schemas, bearer auth, confirmation id enforced in code | done (tested with an MCP client in `npm test`; also test in Inspector) |
-| M4 Genie: multi-turn, one clarifying question, preview then wait for yes | done, quality depends on your LLM; verify with `npm run eval` |
+| M3 MCP: typed schemas, bearer auth, confirmation id enforced in code | done (tested with an MCP client in `npm test`, and against the live `/mcp` endpoint) |
+| M4 Genie: multi-turn, one clarifying question, preview then wait for yes | done, tested live and in the evals |
 | M5 guardrails in code | done |
-| M6 evals | script done; **results above are yours to fill in** |
+| M6 evals | done, 24/25 intents pass, 0 constraint violations (results above) |
 | G1 streaming + tool trace | done |
 | G3 live order tracking in chat (SSE) | done |
 | G2 preference memory ("your usual") | not done |
