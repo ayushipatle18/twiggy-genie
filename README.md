@@ -2,6 +2,14 @@
 
 Order food from any AI assistant over MCP, or from Genie, Twiggy's own chat agent.
 
+## Live demo
+
+- Web app (Genie chat): https://twiggy-genie-4c0o.onrender.com
+- MCP endpoint (Streamable HTTP, bearer token): https://twiggy-genie-4c0o.onrender.com/mcp
+- Get a test token (PowerShell): `Invoke-RestMethod -Method Post -Uri https://twiggy-genie-4c0o.onrender.com/api/eval/token -ContentType "application/json" -Body '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'`
+- Get a test token (curl): `curl -X POST https://twiggy-genie-4c0o.onrender.com/api/eval/token -H "content-type: application/json" -d '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'`
+- Hosted on Render's free plan, so it sleeps when idle: the first request after a break can take up to a minute.
+
 Three pieces in one repo:
 
 | Piece | Where | What it does |
